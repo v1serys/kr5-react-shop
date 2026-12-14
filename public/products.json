@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "Наушники Pulse Audio Pro",
+    "category": "audio",
+    "price": 12990,
+    "discountPercent": 15,
+    "rating": 4.8,
+    "isAvailable": true,
+    "description": "Флагманские беспроводные наушники с адаптивным шумоподавлением ANC, поддержкой кодеков Hi-Res Audio и до 36 часов автономной работы.",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 2,
+    "title": "Клавиатура KeyChronos K8",
+    "category": "accessories",
+    "price": 8490,
+    "discountPercent": 0,
+    "rating": 4.5,
+    "isAvailable": true,
+    "description": "Беспроводная механическая клавиатура с RGB-подсветкой, алюминиевым корпусом и возможностью горячей замены свитчей.",
+    "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 3,
+    "title": "Смарт-часы ChronoFit X",
+    "category": "wearables",
+    "price": 9990,
+    "discountPercent": 20,
+    "rating": 4.7,
+    "isAvailable": false,
+    "description": "Мониторинг здоровья 24/7, яркий AMOLED-дисплей, GPS и защита от воды по стандарту IP68.",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 4,
+    "title": "Мышь GlideMaster Pro",
+    "category": "accessories",
+    "price": 5490,
+    "discountPercent": 0,
+    "rating": 4.6,
+    "isAvailable": true,
+    "description": "Беспроводная игровая мышь с оптическим сенсором 26000 DPI и временем автономной работы до 70 часов.",
+    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 5,
+    "title": "Колонка BassBoom Mini",
+    "category": "audio",
+    "price": 6200,
+    "discountPercent": 10,
+    "rating": 4.4,
+    "isAvailable": true,
+    "description": "Портативная Bluetooth-колонка с глубоким басом, защитой IPX7 и до 20 часов работы от одного заряда.",
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 6,
+    "title": "Микрофон VoiceCast USB",
+    "category": "audio",
+    "price": 7900,
+    "discountPercent": 0,
+    "rating": 4.9,
+    "isAvailable": true,
+    "description": "USB-микрофон для стримов и подкастов с кардиоидной диаграммой направленности и встроенным мониторингом.",
+    "image": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=600&q=80"
+  }
+]
